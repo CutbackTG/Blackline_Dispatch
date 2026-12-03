@@ -1,12 +1,12 @@
 # BlackLine Dispatch
 
-<img src="icon.svg" alt="BlackLine Dispatch route monogram" width="112">
+<img src="logo.svg" alt="BlackLine Dispatch" width="350">
 
 **Discreet. Dedicated. Accountable.**
 
 BlackLine Dispatch is a mobile-first courier planning workspace for independent owner-drivers and small transport businesses. It brings consignment management, journey planning, vehicle profiles, cargo checks and operating-cost calculations into one responsive progressive web application (PWA).
 
-Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The interface uses restrained brass accents, warm ivory in daylight and deep navy at night. Its B-shaped route monogram represents accountable movement from collection to handover.
+Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The interface uses restrained brass accents, warm ivory in daylight and deep navy at night. The supplied black-and-red italic wordmark is used in both interface themes and the installable app icon.
 
 **Development status:** v0.4 prototype. Not a production dispatch or certified navigation system.
 
@@ -93,7 +93,8 @@ index.html                Application and embedded profit calculator
 custody.js                Local custody workflow, photo evidence and GPS log
 manifest.webmanifest      PWA metadata
 sw.js                     Offline application shell
-icon.svg                  Scalable app icon
+icon.svg                  Square app icon using the supplied wordmark
+logo.svg                  Header and README wordmark
 README.md                 Project overview and developer notes
 README.txt                Quick-start and usage notes
 .gitignore                Local secrets and workspace export exclusions
