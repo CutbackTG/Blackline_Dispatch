@@ -1,10 +1,10 @@
 {
-  "name": "Wayfarer Courier Workspace",
-  "short_name": "Wayfarer",
+  "name": "BlackLine Dispatch",
+  "short_name": "BlackLine",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#111b25",
+  "background_color": "#111820",
   "theme_color": "#111b25",
   "icons": [
     {
@@ -13,5 +13,6 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "description": "Courier planning, secure custody, and delivery evidence."
 }
