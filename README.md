@@ -6,7 +6,7 @@ Wayfarer is a mobile-first courier planning workspace for independent owner-driv
 
 Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The Chartroom interface uses restrained brass accents, warm ivory in daylight and deep navy at night.
 
-**Development status:** v0.2 prototype. Not a production dispatch or certified navigation system.
+**Development status:** v0.3 prototype. Not a production dispatch or certified navigation system.
 
 ## Features
 
@@ -15,6 +15,7 @@ Its home-first philosophy is simple: maximise sustainable profit while helping d
 | Dashboard | Daily overview, route planning status and preferred home arrival. |
 | Consignments | Record collection and delivery addresses, fees, cargo and job status. |
 | Map | Reorder stops, preview ordinary driving routes with Google Maps or request commercial routing through HERE. |
+| Custody | Named collection and handover records, seal checks, delivery photo and opt-in local GPS log. |
 | Cargo | Indicative payload and volume checks along the planned stop sequence. |
 | Garage | Store vehicle profiles from small vans through to HGVs, with dimensions, payload, axle count and fuel economy. |
 | Weekly planner | Review confirmed and prospective work across the week. |
@@ -41,6 +42,18 @@ python -m http.server 8000
 
 Open `http://localhost:8000` on your PC. For phone use, deploy the repository to an HTTPS static host such as GitHub Pages or Netlify, then use the browser's install or Add to Home Screen option. Opening a local file directly does not enable the full PWA service worker experience.
 
+## Custody & tracking (v0.3)
+
+1. Create a prospective or confirmed job in Jobs, then open **Custody / proof**.
+2. Select Direct, Secure or Private; record an authorised recipient, declared value and confirm the insurance and handling requirements. Confirm the job in Jobs before collection.
+3. Record sender acknowledgement and package condition. Secure and Private require a numbered seal and exclusive vehicle use. Conflicting collections and planned overlapping loads are blocked by the normal workflow.
+4. When parked, start GPS tracking if appropriate. The browser requests location permission; HTTPS or localhost is required. It records at most one sample every 30 seconds, up to 1,000 samples per consignment. The trace is schematic; the last point can be opened in Google Maps. Recording stops on delivery or manual stop, and is not guaranteed when the app is backgrounded or the phone is locked.
+5. Select a delivery photo from the camera or gallery (JPEG, PNG or WebP, up to 12 MB), then save it. Wayfarer stores a resized JPEG copy, not the original. A saved image cannot be replaced through the normal workflow.
+6. Record recipient acknowledgement, condition, and for Secure/Private, confirm authorised-recipient verification and matching intact seal before releasing. Record exceptions and seek customer-authorised resolution before handover.
+7. Export a local JSON custody report with the ledger, photo and GPS samples. Workspace backups also include this information. Keep them confidential.
+
+**Important:** This is a local-only prototype, not a secure chain-of-custody system. Browser storage is unencrypted and limited; records and device timestamps can be edited externally, and GPS fixes and recipient checks are not independently verified. Only use fictional data until a secure backend, authentication, authorisation, retention controls, encrypted evidence storage and independent security testing are implemented. Do not photograph sensitive contents, faces or identity documents. Live customer tracking, background location service, authenticated proof-of-delivery uploads and remotely accessible tracking links are future work. Do not interact with the app while driving.
+
 ## Mapping and vehicle routing
 
 Google Maps route links can be used without an API key. An optional restricted Google Maps Embed API key enables an embedded ordinary driving preview. This is not a dimension-aware commercial route and the app blocks ordinary previews for larger vehicles and trailers.
@@ -65,7 +78,7 @@ The roadmap includes:
 - Cloud synchronisation between desktop and phone, with authentication and secure credential handling.
 - Cash flow and invoice tracking, and expanded fleet management.
 
-These roadmap features are not implemented in v0.2. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
+These roadmap features are not implemented in v0.3. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
 
 ## Technology and project files
 
@@ -73,6 +86,7 @@ Vanilla HTML, CSS and JavaScript; responsive layouts; browser-local storage; a w
 
 ```text
 index.html                Application and embedded profit calculator
+custody.js                Local custody workflow, photo evidence and GPS log
 manifest.webmanifest      PWA metadata
 sw.js                     Offline application shell
 icon.svg                  Scalable app icon
@@ -83,6 +97,6 @@ README.txt                Quick-start and usage notes
 
 ## Testing and limitations
 
-The prototype was exercised in Chromium for desktop and mobile layouts, sample consignments, theme switching, the profit calculator, Google route links and larger-vehicle preview blocking. Live provider responses with real keys, PWA installation and browser persistence require further device testing. Financial figures are estimates, not tax or accounting advice. Keep regular exports of your workspace.
+The prototype was exercised in Chromium for desktop and mobile layouts, sample consignments, theme switching, the profit calculator, Google route links and larger-vehicle preview blocking. Core custody rules were tested with six JavaScript assertions (exclusive overlap, sequential loads, collection, valid release, seal mismatch and missing photo). Browser integration, camera, GPS, PWA installation, live provider responses and persistence still require end-to-end device testing. Financial figures are estimates, not tax or accounting advice. Keep regular exports of your workspace.
 
 No open-source licence has been selected yet. No third-party API credentials are distributed with the application.
