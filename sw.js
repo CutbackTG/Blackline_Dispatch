@@ -1,4 +1,4 @@
-const CACHE='blackline-dispatch-v04-logo2';
+const CACHE='blackline-dispatch-v041-mapping';
 const SHELL=['./index.html','./manifest.webmanifest','./icon.svg','./logo.svg','./custody.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('wayfarer-')||k.startsWith('blackline-dispatch-'))&&k!==CACHE).map(k=>caches.delete(k))))));
