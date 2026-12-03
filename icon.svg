@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#111b25"/><path d="M256 64 300 220 448 256 300 292 256 448 212 292 64 256 212 220Z" fill="#d9b578"/><circle cx="256" cy="256" r="36" fill="#f4eee2"/><path d="M256 120v272M120 256h272" stroke="#f4eee2" stroke-width="9" opacity=".7"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">BlackLine Dispatch route monogram</title>
+<rect width="512" height="512" fill="#111820"/>
+<rect x="38" y="38" width="436" height="436" rx="84" fill="none" stroke="#344652" stroke-width="5"/>
+<path d="M160 354V158H258C301 158 326 178 326 207C326 236 301 256 258 256H160M258 256C315 256 348 275 348 305C348 335 315 354 258 354H160" fill="none" stroke="#F4EEE2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="160" cy="354" r="20" fill="#D9B578"/>
+<circle cx="160" cy="354" r="7" fill="#111820"/>
+</svg>
