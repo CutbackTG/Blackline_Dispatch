@@ -8,7 +8,7 @@ BlackLine Dispatch is a mobile-first courier planning workspace for independent 
 
 Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The interface uses restrained brass accents, warm ivory in daylight and deep navy at night. The supplied black-and-red italic wordmark is used in both interface themes and the installable app icon.
 
-**Development status:** v0.4 prototype. Not a production dispatch or certified navigation system.
+**Development status:** v0.4.1 prototype. Not a production dispatch or certified navigation system.
 
 ## Features
 
@@ -62,7 +62,7 @@ Open `http://localhost:8000` on your PC. For phone use, deploy the repository to
 
 Google Maps route links can be used without an API key. An optional restricted Google Maps Embed API key enables an embedded ordinary driving preview. This is not a dimension-aware commercial route and the app blocks ordinary previews for larger vehicles and trailers.
 
-HERE geocoding, routing and map display require suitable HERE credentials, network access and enabled services. Commercial vehicle routes depend on accurate vehicle details and provider coverage. Keys are entered in Settings and held in tab memory; they are not included in workspace backups. Configure provider restrictions and billing limits. Never commit API keys or customer data to the repository.
+HERE geocoding, routing and map display require suitable HERE credentials, network access and enabled services. Commercial vehicle routes depend on accurate vehicle details and provider coverage. Enter keys in Settings > Mapping access and select Save mapping keys. By default keys are saved for the current browser tab session, including refreshes. Opt in to Remember keys on this device to retain them across browser restarts in unencrypted local storage. Use only on a trusted device; Clear keys removes the stored credentials. Keys are excluded from workspace backups. Saving does not verify API access. Configure provider restrictions and billing limits. Never commit API keys or customer data to the repository.
 
 - [Google Maps Platform documentation](https://developers.google.com/maps/documentation)
 - [HERE developer documentation](https://www.here.com/docs)
@@ -82,7 +82,7 @@ The roadmap includes:
 - Cloud synchronisation between desktop and phone, with authentication and secure credential handling.
 - Cash flow and invoice tracking, and expanded fleet management.
 
-These roadmap features are not implemented in v0.4. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
+These roadmap features are not implemented in v0.4.1. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
 
 ## Technology and project files
 
