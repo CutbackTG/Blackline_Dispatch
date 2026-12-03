@@ -8,7 +8,7 @@ BlackLine Dispatch is a mobile-first courier planning workspace for independent 
 
 Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The interface uses restrained brass accents, warm ivory in daylight and deep navy at night. The supplied black-and-red italic wordmark is used in both interface themes and the installable app icon.
 
-**Development status:** v0.4.1 prototype. Not a production dispatch or certified navigation system.
+**Development status:** v0.4.2 prototype. Not a production dispatch or certified navigation system.
 
 ## Features
 
@@ -71,7 +71,7 @@ HERE geocoding, routing and map display require suitable HERE credentials, netwo
 
 ## Homeward Mode and future AI dispatch
 
-The prototype compares commercial route duration, handling time and a configurable buffer with the planned departure and home arrival target. The current route sequence is manually arranged. Copy Plan can prepare a plan for manual AI review; redact sensitive customer information before sharing.
+By default, a route starts at the home base and ends at the last delivery. Add a backload as another consignment. Under Map > Stop sequence, enable **Include empty return to base** to include the remaining journey home for that date. Google and HERE use the same itinerary. Open-route mileage, cost and arrival estimates exclude the remaining drive home; only closed routes assess the home arrival target. The prototype compares commercial route duration, handling time and a configurable buffer with the planned departure and, when the return is included, the home arrival target. The current route sequence is manually arranged. Copy Plan can prepare a plan for manual AI review; redact sensitive customer information before sharing.
 
 The roadmap includes:
 
@@ -82,7 +82,7 @@ The roadmap includes:
 - Cloud synchronisation between desktop and phone, with authentication and secure credential handling.
 - Cash flow and invoice tracking, and expanded fleet management.
 
-These roadmap features are not implemented in v0.4.1. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
+These roadmap features are not implemented in v0.4.2. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
 
 ## Technology and project files
 
