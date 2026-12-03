@@ -1,4 +1,4 @@
-WAYFARER | Chartroom edition | prototype 0.2
+BLACKLINE DISPATCH | prototype 0.4
 
 Open index.html in a modern browser to explore. For PWA installation, serve
 this folder over HTTPS or localhost. Configure a home base, working hours and
