@@ -1,12 +1,14 @@
-# Wayfarer · Chartroom Edition
+# BlackLine Dispatch
 
-**Chart your course. Earn your passage. Return home.**
+<img src="icon.svg" alt="BlackLine Dispatch route monogram" width="112">
 
-Wayfarer is a mobile-first courier planning workspace for independent owner-drivers and small transport businesses. It brings consignment management, journey planning, vehicle profiles, cargo checks and operating-cost calculations into one responsive progressive web application (PWA).
+**Discreet. Dedicated. Accountable.**
 
-Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The Chartroom interface uses restrained brass accents, warm ivory in daylight and deep navy at night.
+BlackLine Dispatch is a mobile-first courier planning workspace for independent owner-drivers and small transport businesses. It brings consignment management, journey planning, vehicle profiles, cargo checks and operating-cost calculations into one responsive progressive web application (PWA).
 
-**Development status:** v0.3 prototype. Not a production dispatch or certified navigation system.
+Its home-first philosophy is simple: maximise sustainable profit while helping drivers return home at their preferred time. The interface uses restrained brass accents, warm ivory in daylight and deep navy at night. Its B-shaped route monogram represents accountable movement from collection to handover.
+
+**Development status:** v0.4 prototype. Not a production dispatch or certified navigation system.
 
 ## Features
 
@@ -28,6 +30,8 @@ The appearance follows the device's local clock (light 06:00–17:59, dark other
 
 No build tools or package installation are required.
 
+**Rebrand (v0.4):** BlackLine Dispatch was previously known as Wayfarer. Existing browser storage keys and backup schema remain compatible on the same origin. Before changing the hosting URL or repository path, export a workspace backup and re-import it if necessary. Previously installed PWAs may require a refresh or reinstallation to display the new icon and name.
+
 1. Clone or download this repository.
 2. Open `index.html` in a modern browser to explore the prototype.
 3. In Settings, configure your home base, working hours and preferred arrival time.
@@ -42,13 +46,13 @@ python -m http.server 8000
 
 Open `http://localhost:8000` on your PC. For phone use, deploy the repository to an HTTPS static host such as GitHub Pages or Netlify, then use the browser's install or Add to Home Screen option. Opening a local file directly does not enable the full PWA service worker experience.
 
-## Custody & tracking (v0.3)
+## Custody & tracking (introduced in v0.3)
 
 1. Create a prospective or confirmed job in Jobs, then open **Custody / proof**.
 2. Select Direct, Secure or Private; record an authorised recipient, declared value and confirm the insurance and handling requirements. Confirm the job in Jobs before collection.
 3. Record sender acknowledgement and package condition. Secure and Private require a numbered seal and exclusive vehicle use. Conflicting collections and planned overlapping loads are blocked by the normal workflow.
 4. When parked, start GPS tracking if appropriate. The browser requests location permission; HTTPS or localhost is required. It records at most one sample every 30 seconds, up to 1,000 samples per consignment. The trace is schematic; the last point can be opened in Google Maps. Recording stops on delivery or manual stop, and is not guaranteed when the app is backgrounded or the phone is locked.
-5. Select a delivery photo from the camera or gallery (JPEG, PNG or WebP, up to 12 MB), then save it. Wayfarer stores a resized JPEG copy, not the original. A saved image cannot be replaced through the normal workflow.
+5. Select a delivery photo from the camera or gallery (JPEG, PNG or WebP, up to 12 MB), then save it. BlackLine Dispatch stores a resized JPEG copy, not the original. A saved image cannot be replaced through the normal workflow.
 6. Record recipient acknowledgement, condition, and for Secure/Private, confirm authorised-recipient verification and matching intact seal before releasing. Record exceptions and seek customer-authorised resolution before handover.
 7. Export a local JSON custody report with the ledger, photo and GPS samples. Workspace backups also include this information. Keep them confidential.
 
@@ -78,7 +82,7 @@ The roadmap includes:
 - Cloud synchronisation between desktop and phone, with authentication and secure credential handling.
 - Cash flow and invoice tracking, and expanded fleet management.
 
-These roadmap features are not implemented in v0.3. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
+These roadmap features are not implemented in v0.4. The prototype does not automatically fetch or book live loads, enforce driving-hours rules, optimise stop ordering or synchronise data across devices.
 
 ## Technology and project files
 
